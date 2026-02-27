@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIMCOMA Savings & Shares Monitoring</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="savings.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+<div class="logo-area">
+    <div class="logo-icon">
+        <img src="data:image/jpeg;base64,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B//EACcQAAAFAwUAAwEBAQEAAAAAAAACBCAzARQwAxATMTIRQFASISNw/9oACAEAAAEFAsKqJqWXdXI1PNmr20njOqiall3VyNTzZq9tJ4zqompZd1cjU82avbSeM6qJqWXdXI1PNmr20njOqiall3VyNTzZq9tJ4zqompZd1cjU82avbSeM6qJqWXdXI1PNmr20njOqiall3VyNTzZq9tJ4zqompZd1cjU82avbSeM6qJqWXdXI1PNmr20njOqiall3VyNTzZq9tJ4zqompZd1cjU82avbSeM6qJqWXdXI1PNmr20njOqiall3VyNTzZq9tJ4zqompZd1cjU82avbSeM6qJqWXdXI1PNmr20njOqiall3VyNTzZq9tJ4zqompZd1cjU82avbSeM6qJqWXdXI1PNmr20njOqiall3VyNTzZq9tJ4zqompZd1cjU831KdZ1UTUsu6uRqeb8RVE1LLurkanm+p3TOqiall3VyNTzfUT6n9EzqompZd1cjU831aHNQcuoOfUHPqDn1Rz6mJVE1LLurkanmxU63NT4N9VVE1LLurkanmxF87qif79VVE1LLurkanm3q8nnfsaiYG0zl+oqiall3VyNTzb16cTw6tKVHGQcWmOLTHFpji0xxaY4yDjIOMmJVE1LLurkanm3r07Tr86f2VUTUsu6uRqebevTtDW/gUOWv2VUTUsu6uRqeb8RVE1LLurkanmZqU+NT76qJqWXdXI1PMxUT/AH76qJqWXdXI1PM06agroalB/B6D4r9xVE1LLurkbo/5q/iKompZd1UriG/sv4aqJqWXdXK4hzEFFVRdUFyQXJBckFzpi5ILkguii6KLoouSi5KLkouSi5KLkouSi5KLkouSi5KLkouSi5KLkuJVE1LLur9flKompZN1VPnT/KVRNSSb1p8jV0q6dfyVUbUsrTaRDCqYgtRbGFscWxxbHFscWxxbHFqcWphbGFsYWxhbGFsYWxhbGFsYWxhbGFsYWxhbGFsYWxhbGFsYWxhbGFsbErjanr/1/OVxt6GnrlN+cqif0P7OOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ45DjkOOQ+LVL/Wn+qp0viv6uomBimL+tXTJUW+mLbTFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsQWxBbEFsT/ANV//8QAJhEAAAQGAgMAAwEAAAAAAAAAAAECEAMEEzEyUREUIDBhEiFAQf/aAAgBAhEBPwHwl8yeNgbSmbxcTZFwmzKsFXBXCbMYXl6JfMnjYG0pm8XE2RcJsyrBVwVwmzGF5eiXzJ42BtKZvFxNkXCbMqwVcFcJsxheXol8yeNgbSmbxcTZFwmzKsFXBXCbMYXl6JfMnjYG0pm8XE2RcJsyrBVwVwmzGF5eiXzJ42BtKZvFxNkXCbMqwVcFcJsxheXol8yeNgbSmbxcTZFwmzKsFXBXCbMYXl6JfMnjYG0pm8XE2RcJsyrBVwVwmzGF5eiXzJ42BtKZvFxNkXCbMqwVcFcJsxheXol8yeNgbSmbxcTZFwmzKsFXCbhNmMLy9EvmTxsDaUzeLibIuE2ZVgq4TcJsyrBV/RL5k8bA2lM3i4myLhNmVYKuE3CbMYiIMlDjzl8yeNgbSmbxcTZFwmzKsFXCbhFnNJGKSdCknQpJ14y+ZPGwNpTN4uJsi4TZjC8mgTBccGCWRjkcjkcjnxl8yeNgbSmbxcTBhFwmzGF5OSjFRWxVVsVFbFRWxUVvxl8yeNgbSmbxcTZFwmzxJYl/sdIdL6Ol9HS+jpfR0vo6X0dL74y+ZPGwNpTN4uJsQgr/ACT/AAS+ZPGwNpTN4uJg2REUiwKcV/o7o7g7nwdz4O58Hc+DufB3Pg7nwdz54y+ZPGwNpTNzLkRJVXPJDrrFBehQXoddeh11jrrHXWOusddY66x11jrrHXX4y+ZPGwNpc+F/zS+ZPHwNiPgQ5vYKZQYrpFZOxXTsV0bHYSOwkdhI7CR2EjsJHYSOwkdhI7CR2E+MvmTrT+RcBcM0mODHA4McGP2P2OBwOBwOBwOBwOBwOBx4wj4UQJzLkUyFNOhTToU06FNOhTToU06FNOhTToU06FNOhTToU06FNOhTToU06FNOhTTrygTH+GCUR2/rJaiFZexWXsVl7FZexWXsVl7FZexWXsVl7FZexWXsVl7FZexWXsVl7FZexWXsVl7FZexWXv8AsMv6/wD/xAAiEQABBAIDAQEBAQEAAAAAAAABAAIQMRESAxMwIEAhQVD/2gAIAQERAT8B+GXLqjjuXVAtCDAQk+DLl1Rx3LqgWhBgISfBly6o47l1QLQgwEJPgy5dUcdy6oFoQYCEnwZcuqOO5dUC0IMBCT4MuXVHHcuqBaEGAhJ8GXLqjjuXVAtCDAQk+DLl1Rx3LqgWhBgISfBly6o47l1QLQgwEJPgy5dUcdy6oFoQYCEnwZcuqOO5dUC0IMBCT4MuXVHHcuqBaEFFBCSP74MuXVHHcuqBaEmB8YC1C1Hyy5dUcdy6oFoSYa//ABZ8mXLqjjuXVAtCT8ZKyVkrJWT8suXVHHcuqAhLmZXWupda611rrXWuv5ZcuqOO5dUtP8/Ay5dUcdyakHC7F2rtXau1dq7V2rtXau35ZcuqOO/gsWpWpWpWpWhWhWhWhWhWhWhWhWh+WXLqhl/mZcuqW8i7Atwtgtgtwtwtwtwtwtwtwtwtwtwtwtx8suTSIx+cX84CwFgLAWAsBYCwFgLAWAsBYCwFgLAWAsD6a/8AxZ/XlbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbH/r/AP/EACkQAAAFAwQCAgMBAQEAAAAAAAABAiBxMoGRMDFAQiFQEaESImFBUXD/2gAIAQAABj8C0Sl1mFDk65uTHAKXWYUOTrm5McApdZhQ5OubkxwCl1mFDk65uTHAKXWYUOTrm5McApdZhQ5OubkxwCl1mFDk65uTHAKXWYUOTrm5McApdZhQ5OubkxwCl1mFDk65uTHAKXWYUOTrm5McApdZhQ5OubkxwCl1mFDk65uTHAKXWYUOTrm5McApdZhQ5OubkxwCl1mFDk65uTHAKXWYUOTrm5McApdZhQ5OubkxwCl1mFDk65uTHAKXWYUOTxUxwCl1mFDk+lKXWYUOT6UpdZhQ5PpSl1mFDk8X4/0uAUuswocnjeFKyKjFX0KvohV9Cr6LSKXWYUOTrmX94xS6zChydMmfn/h8YpdZhQ5OmUN/Q7Dyk+IUuswoclhvTD/JChOBQQpIUkKCFCcChOBQnAoTjSKXWYUOSw3pjlFLrMKHJ0/xVSPCi5JS6zChyfSlLrMKHJaov76ApdZhQ5LfzK/oCl1mFDku/U/j+Cn5gUKwNj5hS6zChyZ9KUusyzyV6QpdZln+DHlH2KTGyhsodh2GyhsobKFJikxSYpMUmKTFJikxSYpMUmKTFJikxSYpMUnpFLrMSf8APVlLrM+f+erKXWZ8GP56opdZ3lI8GYr+hUQ3SN0jdORunI3SN0jdIqIVEKiFRCohUQqIVEKiFRCohUQqIVEKiFRCohUQqIVEKi0ilyfXlLvkft4P119DwK1ZFasitWRWrIrVkVqyK1ZFasitWRWrIrVkVqyK1ZFasitWRWrIrVkVqyK1ZFasitWRWrIrVkVqyK1ZFasitWRWrIrVkVqyK1ZFasitWRWrIrVnSMvbfkW3++2+UYH7EZe28pIbfY7DtkdsjtkdsjtkdsjtkdsjtkdsjtkdsjtkdsjtkdsjtkdsjtkdsjtkdsjdWRurI3VkbqyN1ZG6sjdWRurI3VkbqyN1ZG6sjdWRurI3Vn/1X//EACsQAAEEAQIEBgMAAwAAAAAAAAEAIDGxoREwIUBRYUFQcdHw8RCBkXDB4f/aAAgBAAABPyHZxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsynYCuQxNHaGFsuuUWGChDTCMsk9XYDkMTR2hhbLrlFhgoQ0wjP5CMn1aYQaAOg5DE0doYWy65RYYKENMIz+Ry+Jo7Qwtl1yiwwUIaYRn8hxhA6BEHjyGJo7Qwtl1yiwwUIaYYJeIBnh6achiaO0MLZdcosMFCGmChAZ4vgkgEr4wXxe0vlBfN7G1iaO0MLZdcosMFCGmFB6M7XEOWxNHaGFsuuUWGChDTCxAwo0h1PXlsTR2hhbLrlFkCg0rDMIAEEagyCuIT+woADr4LVa8liaO0MLZdcosxEHYB8AH1CJUPqfzVfU/kGPrC+sbWJo7Qwtl1yizGQhwiR0c1iaO0MLZdcos4i9EIdoeJqg9FPj9oEGCtD0Wh6FaHoVoehWh6FaHoVoehWh6FaHoVoehWh6FaHoVoehWh6HaxNHaGFsuuUdzRaLRaLRacpiaO0MLZdcot7EeQMTR2hhbLrlFpdAu3kDE0dofF7l12i06GRqEZx9ahdKOpIzENCRfr86rVarVarVarVarVarVarVarXaxNHaHxe5cWp22p681iaO0IvnxdxET4IYDx8kxNHaEHz4vO6+sDC8AH00IeL+orrYl9YPddv+B7rtfwPdfWD3XygvjBfFHNHd3d3d3d3d3iaO0B9Zo+f3yvE0XT+uwzTOvjyvE0XS/MhgAINQeBRYdNfCenlWNouyE7iwde3BFQf2j0KPhL+UfZfeH2/KkfaH2X3R9l8I+y+Keem5mZmZmZmZmZmcLRdpa3jwx5fgaLgSQA6EcQUEAL14QII1HEdfLYuw/wC9gElqRHodEBR5YGIQhCEIQhCEIQhCEMYxjGMYxjGMYzQudOHr5tqQ+P8Ag+a6a8CEA8TTvWVTzb/ntEviHonc/pd1HdR3Ud1HdR3Ud1HdR3Ud1HdR3Ud1HdR3Ud1HdR3Ud1HdR3Ud3/F4pSlKUpSlKUpSvbzX/9oADAMAAAERAhEAABAIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEMAOoIIIIIIJQABUIMAAEMCsBaoEsAKMIIIIIIJQABUIMAAEMCsBapWMAKAIIIIIIJQABUIMAAEMCsBYhWoBA0MMMIIIJQABUIMAAEMCsBclAkAFKBIAIIIJQABUIMAAEMCMBOBKQQkEEEMIIIJQABUIMAAEJCsEOMIJBKDLLIIIIJQABUIMAAENCoADf/AN7zzzzzCCCCUAAVCDAABDDDAAAAAAAAAAACCCCUAAVCCAAgLCxJwZ99999999CCCCUAAVCcAASYDIAGBNNNNNNNNCCCCUAB/CBAAADDACDDDDDDDDDDCCCCUAAXCBALJAAOBNMMMMMMMMOCCCCEAAVECDDRgADBBAMMMMMMMMCCCCRAAASABBBBBBBBBAAAAAAAACCCCCKDAAAAAAAAAAAAMMMMMMMMCCCCCCSwzzzzzzzzzzzzzzzzzzzCCCCCCCCCCCCCCCCCCCCCCCCCCC9GCCCCCCCCCCCCCCCCCCCCCCCCC//EACERAAICAwADAAMBAAAAAAAAAAABEDERYXEgMKEhQVFA/9oACAECEQE/EPJOM5WfMOyspkv7FXyKsu76k4zlZ8w7KymS/sVfIqy7vqTjOVnzDsrKZL+xV8irLu+pOM5WfMOyspkv7FXyKsu76k4zlZ8w7KymS/sVfIqy7vqTjOVnzDsrKZL+xV8irLu+pOM5WfMOyspkv7FXyKsu76k4zlZ8w7KymS/sVfIqy7vqTjOVnzDsrKZL+xV8irLu+pOM5WfMOyspkv7BXyH/AAWd9ScZys+YdlZTJd0qK+RYX99ScZys+YdlZTI/59KijkJlYGJYGyMMw/NOM5WfMOyspkv6NhBsrybRGkaRpeacZys+YdlZTC/hlnYxBospiRmBgYGHmnGcrPmLFJTFWLhs/wBhPFCdMxfsbBuG4bnmnGcrPmHY2FKZfBp/fcAAJxnKz5h2Nh5EKZmM+9OM/B+AtDzLilBN/DkxGIxGIxGIxGPmTjPwEJhiji1frwkGo1Go1Go1Go1Gr0qMxzYn5pKMGDBgwYMepB/kY2UJSSUvBP8A34ZDabTebzebzebzebzf5JOMyGxYGj9GRggx/Bj+DL+GRkZGRkZGRkZGRl4qaZROU2Mv6NA0DQNA0DQNA0DUNA0DQNA0DQNA0PFNoXg7AZMmTJkyZMmTJkyZMmTJkyZM+S/BUvAkfsbhuG4bhuG4bhuG4bhuG4bhuG4bhuG4bhn/AFqQv9X/xAAgEQACAgIDAQEBAQAAAAAAAAAAMQEQEWEgIXEwQUBR/9oACAEBEQE/EOCbfxWE1LSE/owkVKGn4Jt/FYTUtIT+jCRUoafgm38VhNS0hP6MJFShp+CbfxWE1LSE/owkVKGn4Jt/FYTUtIT+jCRUoafgm38VhNS0hP6MJFShp+CbfxWE1LSE/owkVKGn4Jt/FYTUtIT+jCRUoafgm38VhNS0hP6MJFShp+CbfxWE1LSE/owkVKGn4Jt/FYTUtIT+jCRUoafgm38VhNS0g0jCRUk0Sisck2/isJqWpQ0kM7xFzESauYJt/FYTUtShpqOIyIhJkyZMmY4pt/FYTUtShpqJMzBuNxuNxu4pt/FYSMLcMsnsy/09ns9ns9nvim38VhNRTCf4E2/iuJdTyInB4PB4PB4PB4PB4PHFNv4kxknz0ajQajUaDQaDQaDQaDQaOKbfU8VxWDq8QYgxBiDEGIMQYgxBiOKbfUTjuDDHZEjNhuN5sNhsNhsNhsNhsNhsNnFNwzKCcYMSdnZgwYOzuuzs7Ozs7OzvjPECO7mIlmo1Go1Go1Go1Go1Go1Go1Go1Go1co4jIiEr+uMEbzebzebzebzebzebzebzebzebzebzeYMf1QR/V//xAArEAACAAMFCAMBAQEAAAAAAAAAARExcSBRkbHxECEwQKHB0fBBYYFQ4XD/2gAIAQAAAT8Q49jN9uNYo6YkUVmZQn12qZ1nOy5Hs7nLWM3241ijpiRRWZlCfXapnWc7LkezuctYzfbjWKOmJFFZmUJ9dqmdZzsuR7O5y1jN9uNYo6YkUVmZQn12qZ1nOy5Hs7nLWM3241ijpiRRWZlCfXapnWc7LkezuctYzfbjWKOmJFFZmUJ9dqmdZzsuR7O5y1jN9uNYo6YkUVmZQn12qZ1nOy5Hs7nLWM3241ijpiRRWZlCfXapnWc7LkezuctYzfbjWKOmJFFZmUJ9dqmdZzsuR7O5y1jN9uNYo6YkUVmZQn12qZ1nOy5Hs7nLWM3241ijpiRRWZlCfXapnWc7LkezuctYzfbjWKOmJFFZmUJ9dqmdZzsuR7O5y1jN9uNYo6YkUVmZQn12qZ1nOy5Hs7nLWM3241ijpiRRWZlCfXapnWc7LkezuctYzfbjWKOmJFFZmUJ9dqmdZzsuR7O5y1jN9uNYo6YkUVmZQn12qZ1nOy5Hs7nLWM3241ijpiRRWZlCfXapnWc7LkezuctYzfbjWKOmJFFZmUJ9dqmdZzsuR7O5y1jN9uNYo6YkUVmZQn12qZ1nOy5Hs7nLWM3241ijpiRRWZlCfXapoaP3s+tlyYkPoR05axm+3GsUdMSKKzMoT67ZlUnrJoM/o+qxYLlrGb7caxR0xIorMyhNrtmVT5dXZcmQg+WsZvtxrFHTEiiszKE2u2ZVPNmZQXvEhJ+7+WsZvtxrFHTEiiszqEYuN7jtkVFaRoUZZ72vhr8KqFdsHcRV5B8hYzfbjWKOmJFFZ6QaLL1tW5qo1Blc303WoS+pfQjgkuTJEh/aDzEuTfvhPrg9nhPr8hLGb7caxR0xIorMyg8X3o9qcGmObTwB8GGyBDkLGb7caxR0xIorMyg0X35S2uQptOAofhN3jZHmrGb7caxRufWmSKzI6DRffkKwsMtDeE6jHM2+PKjIi1j4KOJEDkyC8iRXrI+x2RoRpyVjN9uNYoaFZkSL26y5M93crKivki/0zUzMmjPyNnwUGlmliQBI7yGnD17sevduQsZvtxrFHWciR7dZciU01fqUGsU/4FjN9uNYoWDvZEi0uBMyKFH3/onTj3xNhMkA6NH3MDSDSDSDQjQjQjQjQjQjQjQjQjQuQsZvtxrFCUXASgknNODtQIG9++pBcsCC5EBAQEFcQVxBXEFcQVxBXEFcQVxBXEFdyFjN9uPYoe63RGqNxXR/xrGb7cewwtECaUH4akyPt38Wxm+1jeo+GIIhpDNzTW5k3De5n4u6kl+gGn3JUP0PrgYcVNNfhEgvWJBeiC9EF6IL0QXogvRBeiC9EF6IL0QXogvRBeiC9EF65Cxm+1jBIrQl9uiix3dyu61BTgo0IwvMSLvZ9jEi/si73iRd7xIu94kXe8SLveJF3vEi73iRd7xIu94kXe8SLveJF3vEi73iRd7xIu948hYzfax0zO0TYm8Eaf0ZI5XernczP+TYzfba5MxKZ2j3ob4JN/KaqEFvK/vEz4novwL4hRN3sLGBhpEXWB5Fy5ery6b++R6KPZR7KPZR7KPZR7KPZR7KPZR7KPZR7KPZR7KPZXIWFi30+asNXwGYHwECBD7P3bD7Z+7YUwIUIUIUIUIUIUIUIUIUIUIUIUIUIUIU5CwsfrZ6V2zGqF8j+mgs0iP9Cx1ewQHBaL05iAM9xSt30dwotRS3XkYESJG1HZEj/C4PB1cuq8Wb474z+xs0LTe+6Cijpo0uh999P/YlMVTRdM/QaRmoPBqLwLZoUK4/0F8n4rwNPZpDNLZpbNLZpbNLZpbNLZpbNLZpbNLZpbNLZpbNLZpbNLZpb5AwiWKL9NodeAjeQpgQMcTHbDbH+F4jEkrg1I3dTg5WoxCYmSRxR7IhUxMTExMTExMTExMTExMTExMTE/GfjPxn4z8Z+M/GfjPxn4z8Z+M/GfjPx8JW2L5jwTuRtQRGAb2N0JEaOa6NfGvjXxr418a+NfGvjXxr418a+NfGvjXxr418a+NdGujXRro10a6NdGujXRro10a6NdGujXXCeuReJL03rIh/nvvx/UkMjo2KLEp/pH/fr+o0RoNPc01ua+xw1mm2wSo/gdfKTTc6ORHZEwMDAwMDAwMDAwMDAwMDAwMDAwMDAjQjQjQjQjQjQjQjQjQjQjQjQjQjQjQjTizioLfPdMbttN/KUWKgSivO8S6RRfBp7wae8GnvBp7wae8GnvBp7wae8GnvBp7wae8GnvBp7wae8GnvBp7wae8GnvBp7wae8GnvBp7waY8GmPBpjwaY8GmPBpjwaY8GmPBpjwaY8GmPBpjwaY8GmPBpjx/yBOLS+zwISHu/p//Z" alt="LIMCOMA Logo" style="width:28px;height:28px;object-fit:contain;"/>
+        <rect x="4" y="4" width="20" height="20" rx="3" stroke="#2ecc9b" stroke-width="2.5" fill="none"/>
+        <rect x="8" y="8" width="12" height="12" rx="2" stroke="#2ecc9b" stroke-width="2" fill="none" opacity="0.6"/>
+        <rect x="12" y="12" width="4" height="4" rx="1" fill="#2ecc9b" opacity="0.8"/>
+      </svg>
+    </div>
+    <div class="logo-text">LIMCOMA<span>Multi-Purpose Cooperative</span></div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-section-label">Overview</div>
+    <div class="nav-item" onclick="location.href='index.html'">
+      <div class="nav-icon">
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      </div>Dashboard
+    </div>
+
+    <div class="nav-section-label">Management</div>
+    <div class="nav-item" onclick="location.href='members.html'"><div class="nav-icon"></div>Members</div>
+    <div class="nav-item" onclick="location.href='loans.html'"><div class="nav-icon"></div>Loans</div>
+    <div class="nav-item active">
+      <div class="nav-icon">
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>Savings
+    </div>
+    <div class="nav-item" onclick="location.href='reports.html'"><div class="nav-icon"></div>Reports</div>
+
+    <div class="nav-section-label">System</div>
+    <div class="nav-item"><div class="nav-icon"></div>Settings</div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="admin-card">
+      <div class="avatar">SA</div>
+      <div class="admin-info">
+        <div class="admin-name">System Admin</div>
+        <div class="admin-role">Super Administrator</div>
+      </div>
+    </div>
+    <button class="logout-btn">
+      <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      Sign Out
+    </button>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+  <div class="topbar">
+    <div class="page-title">Savings & Shares Monitoring</div>
+  </div>
+
+  <div class="content">
+
+    <!-- MEMBER SUMMARY -->
+    <div class="stats-grid">
+
+      <div class="stat-card">
+        <div class="stat-value" id="totalSavings">₱0</div>
+        <div class="stat-label">Total Savings</div>
+      </div>
+
+      <div class="stat-card accent">
+        <div class="stat-value" id="compulsorySavings">₱0</div>
+        <div class="stat-label">Compulsory Savings</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-value" id="sharedCapital">₱0</div>
+        <div class="stat-label">Shared Capital</div>
+      </div>
+
+    </div>
+
+    <!-- CHART SECTION -->
+    <div class="mid-grid">
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Monthly Savings Overview</div>
+        </div>
+        <canvas id="monthlyChart"></canvas>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Yearly Savings Overview</div>
+        </div>
+        <canvas id="yearlyChart"></canvas>
+      </div>
+
+    </div>
+
+    <!-- TRANSACTION HISTORY -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Transaction History</div>
+      </div>
+
+      <table class="member-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Member</th>
+            <th>Type</th>
+            <th>Amount</th>
+          </tr>
+        </thead>
+        <tbody id="transactionTable">
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</main>
+
+<!-- chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="savings.js"></script>
+</body>
+</html>
